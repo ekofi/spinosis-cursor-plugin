@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "spinosis": {
+      "url": "https://spinosis.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SPINOSIS_AGENT_KEY}"
+      }
+    }
+  }
+}
